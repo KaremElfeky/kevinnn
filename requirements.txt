@@ -1,0 +1,8 @@
+numpy==1.26.4
+python-dotenv==1.0.1
+deepgram-sdk==3.4.0
+openai==1.78.0
+ngrok
+aiohttp
+twilio
+websockets>=14.0
